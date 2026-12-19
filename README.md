@@ -6,7 +6,7 @@
 
 Formulate a Python program to evaluate Boolean expressions using logical operators.
 
-# Date:
+# Date: 19.12.2026
 
 # Aim:
 To write a Python program to evaluate Boolean expressions using logical operators such as AND, OR and NOT and display the results.
